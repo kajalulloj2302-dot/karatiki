@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life Skills Project</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ffe5ec, #e0c3fc, #cde7ff, #fff1b6);
+      min-height: 100vh;
+      padding: 20px;
+      color: #333;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .title {
+      text-align: center;
+      font-size: clamp(30px, 6vw, 55px);
+      color: #7b2cbf;
+      margin-top: 15px;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.12);
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: clamp(18px, 3vw, 28px);
+      color: #d63384;
+      margin: 15px 0 35px;
+      font-weight: bold;
+    }
+
+    .intro {
+      background: rgba(255, 240, 248, 0.92);
+      padding: 25px;
+      border-radius: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+      margin-bottom: 35px;
+      font-size: clamp(17px, 2.5vw, 22px);
+      line-height: 1.9;
+      text-align: justify;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .skill-card {
+      border-radius: 28px;
+      padding: 25px 20px;
+      color: white;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+      transition: 0.3s ease;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-8px) scale(1.02);
+    }
+
+    .skill-card h2 {
+      font-size: clamp(24px, 4vw, 34px);
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    .skill-card p {
+      font-size: clamp(16px, 2.6vw, 20px);
+      line-height: 1.8;
+      text-align: justify;
+      display: none;
+      margin-top: 15px;
+      background: rgba(255,255,255,0.18);
+      padding: 15px;
+      border-radius: 18px;
+    }
+
+    .skill-card.active p {
+      display: block;
+    }
+
+    .skill1 { background: linear-gradient(135deg, #ff6b6b, #ff8e53); }
+    .skill2 { background: linear-gradient(135deg, #6a11cb, #2575fc); }
+    .skill3 { background: linear-gradient(135deg, #00b09b, #96c93d); }
+    .skill4 { background: linear-gradient(135deg, #f7971e, #ffd200); color: #333; }
+    .skill5 { background: linear-gradient(135deg, #fc466b, #3f5efb); }
+    .skill6 { background: linear-gradient(135deg, #11998e, #38ef7d); color: #333; }
+
+    .importance {
+      margin-top: 40px;
+      background: rgba(240, 248, 255, 0.92);
+      padding: 28px;
+      border-radius: 28px;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+    }
+
+    .importance h2 {
+      text-align: center;
+      color: #7b2cbf;
+      font-size: clamp(26px, 5vw, 40px);
+      margin-bottom: 18px;
+    }
+
+    .importance p {
+      font-size: clamp(17px, 2.8vw, 22px);
+      line-height: 2;
+      text-align: justify;
+      color: #333;
+    }
+
+    .credit {
+      text-align: center;
+      margin-top: 35px;
+      font-size: clamp(20px, 4vw, 30px);
+      font-weight: bold;
+      color: #c2185b;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px;
+      }
+
+      .intro, .importance {
+        padding: 20px;
+      }
+
+      .skill-card {
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">🌟 LIFE SKILLS PROJECT 🌟</h1>
+    <p class="subtitle">विद्यार्थ्यांसाठी जीवनात उपयोगी पडणारी महत्त्वाची कौशल्ये</p>
+
+    <div class="intro">
+      <b>Life Skills</b> म्हणजे जीवनात यशस्वी होण्यासाठी आणि आनंदी राहण्यासाठी आवश्यक असलेली कौशल्ये.
+      ही कौशल्ये विद्यार्थ्यांना शाळेत, घरी, मित्रांमध्ये आणि भविष्यात खूप उपयोगी पडतात.
+      खाली काही महत्त्वाच्या Life Skills दिलेल्या आहेत.  
+      <b>प्रत्येक card वर click करा आणि माहिती बघा.</b>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card skill1" onclick="toggleInfo(this)">
+        <h2>🗣️ Communication</h2>
+        <p>
+          Communication म्हणजे इतरांशी नीट, स्पष्ट आणि नम्रपणे बोलण्याची कला.
+          यामुळे मित्र, शिक्षक आणि कुटुंबासोबत चांगले संबंध तयार होतात.
+        </p>
+      </div>
+
+      <div class="skill-card skill2" onclick="toggleInfo(this)">
+        <h2>💪 Confidence</h2>
+        <p>
+          Confidence म्हणजे स्वतःवर विश्वास ठेवणे.
+          आत्मविश्वासामुळे आपण स्टेजवर बोलू शकतो, प्रश्नांची उत्तरे देऊ शकतो आणि नवीन गोष्टी शिकू शकतो.
+        </p>
+      </div>
+
+      <div class="skill-card skill3" onclick="toggleInfo(this)">
+        <h2>🤝 Teamwork</h2>
+        
+          Teamwork म्हणजे इतरांसोबत मिळून काम करणे.
+          गटात काम केल्याने सहकार्य, समजूतदारपणा आणि जबाबदारी वाढते.
+        </p>
+      </div>
+
+      <div class="skill-card skill4" onclick="toggleInfo(this)">
+        <h2>⏰ Time Management</h2>
+        <p>
+          Time Management म्हणजे वेळेचे योग्य नियोजन करणे.
+          अभ्यास, खेळ, झोप आणि इतर कामांसाठी वेळ व्यवस्थित वापरणे खूप महत्त्वाचे आहे.
+        </p>
+      </div>
+
+      <div class="skill-card skill5" onclick="toggleInfo(this)">
+        <h2>🌟 Leadership</h2>
+        <p>
+          Leadership म्हणजे इतरांना योग्य दिशेने नेणे आणि जबाबदारी घेणे.
+          चांगला नेता आत्मविश्वासाने आणि समजूतदारपणे निर्णय घेतो.
+        </p>
+      </div>
+
+      <div class="skill-card skill6" onclick="toggleInfo(this)">
+        <h2>😌 Stress Management</h2>
+        <p>
+          Stress Management म्हणजे ताण आणि घाबरटपणा शांतपणे सांभाळणे.
+          यामुळे परीक्षा, स्पर्धा किंवा अडचणीच्या वेळी आपण शांत राहू शकतो.
+        </p>
+      </div> 
+    </div>
+
+    <div class="importance">
+      <h2>📖 Life Skills चे महत्त्व</h2>
+      <p>
+        Life Skills विद्यार्थ्यांच्या सर्वांगीण विकासासाठी अत्यंत आवश्यक आहेत.
+        या कौशल्यांमुळे आत्मविश्वास वाढतो, निर्णय क्षमता सुधारते, वेळेचे नियोजन करता येते,
+        आणि इतरांशी चांगले संबंध निर्माण होतात. शालेय जीवनात तसेच भविष्यातील यशासाठी
+        Life Skills खूप महत्त्वाच्या आहेत. त्यामुळे प्रत्येक विद्यार्थ्याने या कौशल्यांचा
+        सराव करणे आवश्यक आहे.
+      </p>
+    </div>
+
+    <div class="credit">💖 CREATED BY KARTIKI</div>
+  </div>
+
+  <script>
+    function toggleInfo(card) {
+      card.classList.toggle("active");  
+      
+    }
+  </script>
+
+</body>
+</html>
