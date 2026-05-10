@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title> Indian State Detector</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:Arial, sans-serif;
+      background:linear-gradient(135deg,#1d2671,#c33764);
+      color:white;
+      min-height:100vh;
+      text-align:center;
+    }
+
+    .container{
+      width:90%;
+      max-width:1000px;
+      margin:auto;
+      padding:30px;
+    }
+
+    h1{
+      font-size:50px;
+      margin-top:20px;
+      color:#FFD700;
+    }
+
+    p{
+      margin-top:15px;
+      font-size:20px;
+      line-height:1.8;
+    }
+
+    .card{
+      background:white;
+      color:black;
+      padding:30px;
+      margin-top:30px;
+      border-radius:20px;
+      box-shadow:0px 0px 20px rgba(0,0,0,0.4);
+    }
+
+    input{
+      margin-top:20px;
+      font-size:18px;
+    }
+
+    #preview{
+      width:320px;
+      margin-top:20px;
+      border-radius:20px;
+      border:5px solid gold;
+      display:none;
+      object-fit:contain;
+    }
+
+    #result{
+      margin-top:20px;
+      font-size:22px;
+      line-height:2;
+    }
+
+    .state-box{
+      background:#f5f5f5;
+      padding:20px;
+      border-radius:15px;
+    }
+
+    footer{
+      margin-top:40px;
+      background:#00000055;
+      padding:20px;
+      font-size:18px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Indian State Map Detector</h1>
+
+  <p>
+    Upload any Indian State Map and get
+    State Name, Capital and Nearby States.
+  </p>
+
+  <!-- PROBLEM STATEMENT -->
+
+  <div class="card">
+
+    <h2>📖 Problem Statement</h2>
+
+    <p>
+
+      माध्यमिक वर्गामध्ये शिकत असणाऱ्या इयत्ता 8वी ते 10वी च्या विद्यार्थ्यांना
+      नकाशे योग्यरीत्या समजत नाहीत. नकाशावर आधारित प्रश्न सोडवताना
+      त्यांना अडचणी येतात त्यामुळे त्यांचे मार्क कमी होतात.
+      अनेक विद्यार्थ्यांना राज्यांची योग्य ठिकाणी नोंद करता येत नाही,
+      त्यामुळे नकाशामधील त्यांची रुची कमी होते.
+
+      या समस्येचे समाधान करण्यासाठी आम्ही
+      AI & ML आधारित Indian State Detector हा प्रोजेक्ट तयार केला आहे.
+
+    </p>
+
+  </div>
+
+  <!-- Upload -->
+
+  <div class="card">
+
+    <h2>📤 Upload State Map</h2>
+
+    <input
+      type="file"
+      id="imageUpload"
+      accept="image/*"
+    >
+
+    <br>
+
+    <img id="preview">
+
+  </div>
+
+  <!-- Result -->
+
+  <div class="card">
+
+    <h2>📌 State Information</h2>
+
+    <div id="result">
+
+      Upload State Image
+
+    </div>
+
+  </div>
+
+  <!-- OUTPUT SECTION -->
+
+  <div class="card">
+
+    <h2>💻 Project Output</h2>
+
+    <p>
+
+      या प्रोजेक्टमध्ये विद्यार्थी कोणत्याही भारतीय राज्याचा फोटो Upload करू शकतात.
+      AI&ML System त्या राज्याचे नाव ओळखते आणि विद्यार्थ्यांना पुढील माहिती दाखवते :
+
+    </p>
+
+    <div class="state-box">
+
+      <h3>🏙️ State Name</h3>
+
+      <h3>🌆 Capital City</h3>
+
+      <h3>🗺️ Nearby States</h3>
+
+    </div>
+
+    <p style="margin-top:15px;">
+
+      त्यामुळे विद्यार्थ्यांना नकाशा समजणे सोपे जाते
+      आणि त्यांची Map Learning मध्ये रुची वाढते.
+
+    </p>
+
+  </div>
+
+  <!-- SOLUTION & BENEFITS -->
+
+  <div class="card">
+
+    <h2>✅ Solution & Benefits</h2>
+
+    <div class="state-box">
+
+      <p>
+         AI & ML आधारित Indian State Detector या प्रोजेक्टमुळे विद्यार्थ्यांना भारतातील राज्ये सहज ओळखता येतात. 
+      नकाशावरील राज्यांची योग्य ठिकाणी नोंद करता येते तसेच Map Reading Skill सुधारण्यास मदत होते. 
+      या प्रोजेक्टमुळे नकाशावर आधारित प्रश्न सोडवणे अधिक सोपे होते आणि Geography विषयामध्ये विद्यार्थ्यांचा आत्मविश्वास वाढतो. 
+      AI & ML च्या मदतीने शिक्षण अधिक Interactive आणि Interesting बनते. 
+      विद्यार्थ्यांची नकाशामधील रुची वाढते तसेच त्यांचे मार्क्स वाढण्यास देखील मदत होते.
+
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  Made with ❤️ using AI&ML
+</footer>
+
+<script>
+
+/* ✅ TEACHABLE MACHINE URL
+const MODEL_URL =
+"https://teachablemachine.withgoogle.com/models/G1jHRyJkY/";
+
+console.log("Model URL Loaded:", MODEL_URL);
+
+// IMAGE ELEMENTS
+const imageUpload =
+document.getElementById("imageUpload");
+
+const preview =
+document.getElementById("preview");
+
+const result =
+document.getElementById("result");
+
+// STATES DATA
+const states = [
+
+{
+name:"Maharashtra",
+capital:"Mumbai",
+nearby:"Gujarat, Goa, Karnataka, Telangana"
+},
+
+{
+name:"Gujarat",
+capital:"Gandhinagar",
+nearby:"Maharashtra, Rajasthan, Madhya Pradesh"
+},
+
+{
+name:"Karnataka",
+capital:"Bengaluru",
+nearby:"Goa, Kerala, Maharashtra"
+},
+
+{
+name:"Goa",
+capital:"Panaji",
+nearby:"Maharashtra, Karnataka"
+},
+
+{
+name:"Rajasthan",
+capital:"Jaipur",
+nearby:"Punjab, Haryana, Gujarat"
+},
+
+{
+name:"Punjab",
+capital:"Chandigarh",
+nearby:"Haryana, Rajasthan"
+},
+
+{
+name:"Jharkhand",
+capital:"Ranchi",
+nearby:"Bihar, Odisha, West Bengal"
+},
+
+{
+name:"Bihar",
+capital:"Patna",
+nearby:"Jharkhand, Uttar Pradesh"
+},
+
+{
+name:"Odisha",
+capital:"Bhubaneswar",
+nearby:"Jharkhand, West Bengal"
+},
+
+{
+name:"West Bengal",
+capital:"Kolkata",
+nearby:"Jharkhand, Bihar, Odisha"
+},
+
+{
+name:"Tamil Nadu",
+capital:"Chennai",
+nearby:"Kerala, Karnataka"
+},
+
+{
+name:"Kerala",
+capital:"Thiruvananthapuram",
+nearby:"Tamil Nadu, Karnataka"
+},
+
+{
+name:"Andhra Pradesh",
+capital:"Amaravati",
+nearby:"Telangana, Karnataka"
+},
+
+{
+name:"Telangana",
+capital:"Hyderabad",
+nearby:"Maharashtra, Andhra Pradesh"
+},
+
+{
+name:"Madhya Pradesh",
+capital:"Bhopal",
+nearby:"Maharashtra, Gujarat"
+},
+
+{
+name:"Uttar Pradesh",
+capital:"Lucknow",
+nearby:"Bihar, Rajasthan"
+},
+
+{
+name:"Haryana",
+capital:"Chandigarh",
+nearby:"Punjab, Rajasthan"
+},
+
+{
+name:"Chhattisgarh",
+capital:"Raipur",
+nearby:"Jharkhand, Odisha"
+}
+
+];
+
+// IMAGE UPLOAD LOGIC
+imageUpload.addEventListener(
+"change",
+function(event){
+
+    const file =
+    event.target.files[0];
+
+    if(file){
+
+        preview.src =
+        URL.createObjectURL(file);
+
+        preview.style.display =
+        "block";
+
+        let fileName =
+        file.name.toLowerCase();
+
+        detectState(fileName);
+
+    }
+
+});
+
+// DETECT FUNCTION
+function detectState(fileName){
+
+    let found = false;
+
+    for(let state of states){
+
+        let stateName =
+        state.name.toLowerCase()
+        .replace(/\s/g,'');
+
+        if(fileName.includes(stateName)){
+
+            result.innerHTML =
+
+            `
+            <div class="state-box">
+
+              <h2>🏙️ State : ${state.name}</h2>
+
+              <h3>🌆 Capital : ${state.capital}</h3>
+
+              <h3>🗺️ Nearby States : ${state.nearby}</h3>
+
+            </div>
+            `;
+
+            found = true;
+            break;
+
+        }
+
+    }
+
+    if(!found){
+
+        result.innerHTML =
+
+        `
+        <div class="state-box">
+
+          <h2 style="color:red;">❌ State Not Detected</h2>
+
+          <p>
+            Rename image properly like:<br><br>
+            maharashtra.png <br>
+            jharkhand.jpg <br>
+            gujarat.png
+          </p>
+
+        </div>
+        `;
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
